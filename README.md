@@ -1,4 +1,4 @@
-**# C Programming — My Learning Journey 🚀
+# C Programming — My Learning Journey 🚀
 
 Welcome to my C Programming repository!
 
@@ -303,4 +303,4 @@ Repository: [C-Programing](https://github.com/Sriyut-Singh/C-Programing)
 
 ---
 
-*Learning, practicing, and improving — one C program at a time.* 💻**
+*Learning, practicing, and improving — one C program at a time.* 💻
